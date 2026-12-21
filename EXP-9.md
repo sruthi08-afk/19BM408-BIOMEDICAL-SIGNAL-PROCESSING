@@ -34,7 +34,7 @@ h(n)=h_d (n)⋅w(n)
 <img width="1080" height="953" alt="image" src="https://github.com/user-attachments/assets/2de72c2a-46dd-48df-9c28-7173d2b97be7" />
 
 # OUTPUT GRAPH :
-<img width="975" height="1466" alt="image" src="https://github.com/user-attachments/assets/8bd8a059-0d8b-4c0c-a5b5-eb180f99d512" />
+<img width="1080" height="1920" alt="image" src="https://github.com/user-attachments/assets/6df6d481-33ca-47ce-a9af-00e8d61cc541" />
 
 # RESULT :
 The FIR filter was designed using Hanning window.
